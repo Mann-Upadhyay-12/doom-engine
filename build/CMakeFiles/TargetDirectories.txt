@@ -1,4 +1,0 @@
-/home/mann/CHAMP/projects/doom/doombsp/build/CMakeFiles/doom.dir
-/home/mann/CHAMP/projects/doom/doombsp/build/CMakeFiles/run.dir
-/home/mann/CHAMP/projects/doom/doombsp/build/CMakeFiles/edit_cache.dir
-/home/mann/CHAMP/projects/doom/doombsp/build/CMakeFiles/rebuild_cache.dir
