@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/mann/CHAMP/projects/doom/doombsp/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
